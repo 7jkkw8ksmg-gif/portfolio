@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="极简系列油烟机 产品渲染示意图">
+  <defs>
+    <linearGradient id="bgH" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#f8fafc" />
+      <stop offset="1" stop-color="#dbe0e8" />
+    </linearGradient>
+    <linearGradient id="steelH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f8fb" />
+      <stop offset="0.5" stop-color="#cbd2dc" />
+      <stop offset="1" stop-color="#9aa3b0" />
+    </linearGradient>
+    <linearGradient id="steelH2" x1="0" y1="0" x2="1" y2="0.7">
+      <stop offset="0" stop-color="#e9edf3" />
+      <stop offset="0.5" stop-color="#b6bfca" />
+      <stop offset="1" stop-color="#8c96a4" />
+    </linearGradient>
+    <linearGradient id="glassH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b313a" />
+      <stop offset="1" stop-color="#0c1015" />
+    </linearGradient>
+    <linearGradient id="meshH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#525a65" />
+      <stop offset="1" stop-color="#252b33" />
+    </linearGradient>
+    <filter id="softH" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bgH)" />
+  <rect x="0" y="0" width="1200" height="640" fill="#ffffff" opacity="0.3" />
+
+  <!-- 投影 -->
+  <ellipse cx="600" cy="624" rx="300" ry="30" fill="#0b1220" opacity="0.16" filter="url(#softH)" />
+
+  <!-- 烟道 -->
+  <rect x="512" y="96" width="176" height="232" rx="10" fill="url(#steelH)" />
+  <rect x="512" y="96" width="26" height="232" rx="10" fill="#ffffff" opacity="0.55" />
+  <rect x="512" y="96" width="176" height="232" rx="10" fill="none" stroke="#7c8695" stroke-opacity="0.28" />
+
+  <!-- 机身 -->
+  <path d="M340 322 H860 Q874 322 870 336 L810 552 Q805 568 788 568 H412 Q395 568 390 552 L330 336 Q326 322 340 322 Z" fill="url(#steelH2)" />
+  <path d="M352 334 H848 Q857 334 854 344 L802 472 H398 L346 344 Q343 334 352 334 Z" fill="#ffffff" opacity="0.4" />
+  <path d="M340 322 H860 Q874 322 870 336 L810 552 Q805 568 788 568 H412 Q395 568 390 552 L330 336 Q326 322 340 322 Z" fill="none" stroke="#7c8695" stroke-opacity="0.35" stroke-width="1.5" />
+
+  <!-- 控制面板 -->
+  <rect x="430" y="424" width="340" height="92" rx="14" fill="url(#glassH)" />
+  <rect x="430" y="424" width="340" height="92" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.16" />
+  <circle cx="540" cy="470" r="11" fill="#e9edf3" />
+  <circle cx="540" cy="470" r="4" fill="#0071e3" />
+  <circle cx="600" cy="470" r="11" fill="#5a6472" />
+  <circle cx="660" cy="470" r="11" fill="#5a6472" />
+  <rect x="508" y="494" width="184" height="3" rx="1.5" fill="#ffffff" opacity="0.18" />
+
+  <!-- 油网 -->
+  <rect x="398" y="568" width="404" height="34" rx="17" fill="url(#meshH)" />
+  <rect x="412" y="578" width="376" height="4" rx="2" fill="#ffffff" opacity="0.2" />
+</svg>
