@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>林知夏 · 视觉设计师作品集</title>
+  <meta name="description" content="林知夏，视觉与工业设计师。专注产品渲染、珠宝视觉与品牌形象设计。现代、克制、注重细节。" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- 极简 favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230071e3'/><text x='50' y='70' font-size='54' font-family='Helvetica' fill='white' text-anchor='middle'>Z</text></svg>" />
+
+  <!-- 1. 主题预置：先于渲染执行，避免暗黑模式闪烁 -->
+  <script src="js/theme-init.js"></script>
+
+  <!-- 2. Tailwind CSS（Play CDN） -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: [
+              '-apple-system', 'BlinkMacSystemFont', '"SF Pro Text"', '"SF Pro Display"',
+              '"Helvetica Neue"', '"PingFang SC"', '"Hiragino Sans GB"', '"Microsoft YaHei"', 'sans-serif'
+            ]
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- 3. 自定义样式（放在 Tailwind 之后，保证优先级） -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="site-body">
+
+  <!-- 背景光晕装饰 -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="glow glow-a"></span>
+    <span class="glow glow-b"></span>
+  </div>
+
+  <!-- ============ 顶部导航 ============ -->
+  <header id="siteHeader" class="site-header">
+    <nav class="nav container-x" aria-label="主导航">
+      <a href="#home" class="brand" aria-label="返回首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">LIN ZHIXIA</span>
+      </a>
+
+      <ul class="nav-list">
+        <li><a class="nav-link" href="#home" data-nav>首页</a></li>
+        <li><a class="nav-link" href="#about" data-nav>简介</a></li>
+        <li><a class="nav-link" href="#work" data-nav>作品</a></li>
+        <li><a class="nav-link" href="#contact" data-nav>联系</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button"
+                aria-label="切换深色模式" aria-pressed="false" title="切换深色模式">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+          </svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </svg>
+        </button>
+
+        <button id="menuToggle" class="icon-btn menu-toggle" type="button"
+                aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="menu-line" aria-hidden="true"></span>
+          <span class="menu-line" aria-hidden="true"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- 移动端菜单 -->
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="#home" data-nav>首页</a>
+      <a href="#about" data-nav>简介</a>
+      <a href="#work" data-nav>作品</a>
+      <a href="#contact" data-nav>联系</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ 首页 Hero ============ -->
+    <section id="home" class="hero">
+      <div class="container-x">
+        <p class="eyebrow reveal">Visual Designer · Industrial &amp; Jewelry</p>
+
+        <h1 class="hero-title reveal">
+          把想法，<br class="hidden sm:block" />
+          做成<span class="gradient-text">看得见</span>的样子。
+        </h1>
+
+        <p class="hero-sub reveal">
+          我是林知夏，一名产品与视觉设计师。用克制的线条和细腻的光影，
+          把工业结构做成有温度的产品，把金属与宝石做成能被打动的画面。
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#work" class="btn btn-primary">
+            查看作品
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">合作洽谈</a>
+        </div>
+
+        <div class="stats reveal">
+          <div class="stat">
+            <span class="stat-num">6</span>
+            <span class="stat-label">年设计经验</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">40+</span>
+            <span class="stat-label">完成项目</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">3</span>
+            <span class="stat-label">设计奖项</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">12</span>
+            <span class="stat-label">合作品牌</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 个人简介 ============ -->
+    <section id="about" class="section">
+      <div class="container-x">
+        <header class="section-head">
+          <p class="eyebrow">About</p>
+          <h2 class="section-title">在功能与美感之间，<br />找到那条最舒服的线。</h2>
+        </header>
+
+        <div class="about-grid">
+          <!-- 名片卡 -->
+          <aside class="about-card reveal">
+            <div class="avatar" aria-hidden="true">
+              <span>ZX</span>
+            </div>
+            <div>
+              <p class="about-name">林知夏</p>
+              <p class="about-role">视觉 / 工业设计师 · 上海</p>
+            </div>
+            <ul class="about-list">
+              <li><span class="dot"></span>产品渲染与三维视觉</li>
+              <li><span class="dot"></span>珠宝与高端消费品视觉</li>
+              <li><span class="dot"></span>品牌视觉与页面设计</li>
+            </ul>
+            <a class="about-mail" href="mailto:hello@linzhixia.design">hello@linzhixia.design</a>
+          </aside>
+
+          <!-- 介绍正文 -->
+          <div class="about-text reveal">
+            <p>
+              过去六年，我在家电与珠宝两个领域来回切换：一边要算清结构与散热，
+              一边要追一颗宝石的火彩。看似相反，其实同一件事——
+              把复杂的工程，收拢成一眼看上去"理所当然"的形态。
+            </p>
+            <p>
+              我习惯从材质开始做设计：拉丝钢的亚光、黑玻璃的镜面、金属的冷调与钻石的折射，
+              决定了产品该有多厚的倒角、画面该有多硬的高光。
+              剩下的工作，就是把多余的部分一点点删掉。
+            </p>
+
+            <div class="tag-row">
+              <span class="tag">产品渲染</span>
+              <span class="tag">工业设计</span>
+              <span class="tag">珠宝视觉</span>
+              <span class="tag">Blender / KeyShot</span>
+              <span class="tag">Figma</span>
+              <span class="tag">品牌视觉</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 作品展示 ============ -->
+    <section id="work" class="section section-soft">
+      <div class="container-x">
+        <header class="section-head">
+          <p class="eyebrow">Selected Work</p>
+          <h2 class="section-title">作品展示</h2>
+          <p class="section-sub">
+            两组代表作品：一组是把结构藏进极简形态里的家电产品渲染，
+            一组是强调材质与火彩的珠宝视觉。
+          </p>
+        </header>
+
+        <div class="work-grid">
+          <!-- 作品 1：油烟机 -->
+          <article class="work-card reveal">
+            <a class="work-media" href="assets/images/hood.svg" target="_blank" rel="noopener"
+               aria-label="查看《极简系列油烟机》大图">
+              <img class="work-img" src="assets/images/hood.svg"
+                   alt="极简系列油烟机 产品渲染图，拉丝不锈钢与黑玻璃材质" loading="lazy" />
+              <span class="work-overlay">
+                <span class="overlay-tag">Product Render · 2024</span>
+                <span class="overlay-cta">查看大图</span>
+              </span>
+            </a>
+            <div class="work-info">
+              <div>
+                <h3 class="work-title">极简系列油烟机</h3>
+                <p class="work-desc">工业设计 / 三维渲染 · 拉丝不锈钢 + 黑玻璃</p>
+              </div>
+              <span class="work-year">2024</span>
+            </div>
+          </article>
+
+          <!-- 作品 2：珠宝渲染 -->
+          <article class="work-card reveal">
+            <a class="work-media" href="assets/images/jewelry.svg" target="_blank" rel="noopener"
+               aria-label="查看《星芒钻石戒指》大图">
+              <img class="work-img" src="assets/images/jewelry.svg"
+                   alt="星芒钻石戒指 珠宝渲染图，深色背景下的金属与钻石火彩" loading="lazy" />
+              <span class="work-overlay">
+                <span class="overlay-tag">Jewelry Render · 2023</span>
+                <span class="overlay-cta">查看大图</span>
+              </span>
+            </a>
+            <div class="work-info">
+              <div>
+                <h3 class="work-title">星芒钻石戒指</h3>
+                <p class="work-desc">珠宝视觉 / 材质渲染 · 铂金与多面切割主石</p>
+              </div>
+              <span class="work-year">2023</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 社交链接 ============ -->
+    <section id="contact" class="section">
+      <div class="container-x">
+        <header class="contact-head">
+          <p class="eyebrow">Contact</p>
+          <h2 class="contact-title">一起做点<br />有意思的东西。</h2>
+          <a class="mail-link" href="mailto:hello@linzhixia.design">hello@linzhixia.design</a>
+        </header>
+
+        <div class="social-grid">
+          <a class="social-card" href="https://www.behance.net/" target="_blank" rel="noopener">
+            <span class="social-mark">Bē</span>
+            <span class="social-body">
+              <span class="social-name">Behance</span>
+              <span class="social-desc">完整项目过程</span>
+            </span>
+            <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M9 7h8v8" />
+            </svg>
+          </a>
+
+          <a class="social-card" href="https://dribbble.com/" target="_blank" rel="noopener">
+            <span class="social-mark">Dr</span>
+            <span class="social-body">
+              <span class="social-name">Dribbble</span>
+              <span class="social-desc">日常视觉练习</span>
+            </span>
+            <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M9 7h8v8" />
+            </svg>
+          </a>
+
+          <a class="social-card" href="https://www.zcool.com.cn/" target="_blank" rel="noopener">
+            <span class="social-mark">ZC</span>
+            <span class="social-body">
+              <span class="social-name">站酷 ZCOOL</span>
+              <span class="social-desc">中文作品主页</span>
+            </span>
+            <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M9 7h8v8" />
+            </svg>
+          </a>
+
+          <a class="social-card" href="https://www.instagram.com/" target="_blank" rel="noopener">
+            <span class="social-mark">IG</span>
+            <span class="social-body">
+              <span class="social-name">Instagram</span>
+              <span class="social-desc">幕后与快照</span>
+            </span>
+            <svg class="social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M9 7h8v8" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 底部 ============ -->
+  <footer class="site-footer">
+    <div class="container-x footer-inner">
+      <p class="footer-copy">© <span id="year">2026</span> 林知夏 · 保留所有权利</p>
+      <p class="footer-note">Built with HTML · CSS · JavaScript · Tailwind CSS</p>
+    </div>
+  </footer>
+
+  <!-- 回到顶部 -->
+  <button id="toTop" class="to-top" type="button" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M6 11l6-6 6 6" />
+    </svg>
+  </button>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
