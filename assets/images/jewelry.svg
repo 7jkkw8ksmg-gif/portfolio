@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="星芒钻石戒指 珠宝渲染示意图">
+  <defs>
+    <radialGradient id="bgJ" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0" stop-color="#262b34" />
+      <stop offset="0.55" stop-color="#0e1116" />
+      <stop offset="1" stop-color="#05060a" />
+    </radialGradient>
+    <radialGradient id="haloJ" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9fd4ff" stop-opacity="0.5" />
+      <stop offset="0.55" stop-color="#5b8fd0" stop-opacity="0.14" />
+      <stop offset="1" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="facetA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.5" stop-color="#d3e8ff" />
+      <stop offset="1" stop-color="#7ea8d8" />
+    </linearGradient>
+    <linearGradient id="facetB" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef7ff" />
+      <stop offset="1" stop-color="#6f93bd" />
+    </linearGradient>
+    <linearGradient id="facetC" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#bdd9f7" />
+      <stop offset="1" stop-color="#3d5a7d" />
+    </linearGradient>
+    <linearGradient id="goldJ" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7e9c8" />
+      <stop offset="0.35" stop-color="#d9ba7c" />
+      <stop offset="0.62" stop-color="#a8863f" />
+      <stop offset="1" stop-color="#e9d4a6" />
+    </linearGradient>
+    <filter id="blurJ" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="34" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bgJ)" />
+  <circle cx="600" cy="380" r="340" fill="url(#haloJ)" />
+
+  <!-- 地面反光 -->
+  <ellipse cx="600" cy="772" rx="220" ry="26" fill="#8fb6e0" opacity="0.16" filter="url(#blurJ)" />
+
+  <!-- 戒圈 -->
+  <ellipse cx="600" cy="592" rx="132" ry="146" fill="none" stroke="url(#goldJ)" stroke-width="22" />
+  <ellipse cx="600" cy="592" rx="132" ry="146" fill="none" stroke="#ffffff" stroke-opacity="0.3"
+           stroke-width="4" stroke-linecap="round" stroke-dasharray="70 300" />
+  <ellipse cx="600" cy="592" rx="132" ry="146" fill="none" stroke="#000000" stroke-opacity="0.18" stroke-width="1.5" />
+
+  <!-- 戒托 -->
+  <path d="M526 466 L674 466 L648 510 L552 510 Z" fill="url(#goldJ)" />
+
+  <!-- 钻石冠部 -->
+  <path d="M600 214 L742 300 L690 372 L510 372 L458 300 Z" fill="url(#facetA)" />
+  <path d="M600 214 L742 300 L690 372 L600 300 Z" fill="url(#facetB)" opacity="0.92" />
+  <path d="M458 300 L510 372 L600 300 L600 214 Z" fill="url(#facetC)" opacity="0.8" />
+  <path d="M600 214 L742 300 L600 300 Z" fill="#ffffff" opacity="0.55" />
+  <path d="M600 214 L458 300 L600 300 Z" fill="#ffffff" opacity="0.25" />
+
+  <!-- 钻石亭部 -->
+  <path d="M510 372 L600 548 L600 372 Z" fill="url(#facetB)" />
+  <path d="M690 372 L600 548 L600 372 Z" fill="url(#facetC)" />
+
+  <!-- 刻面高光 -->
+  <path d="M458 300 L600 300 L690 372" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2" />
+  <path d="M510 372 L600 548 L690 372" fill="none" stroke="#ffffff" stroke-opacity="0.32" stroke-width="2" />
+  <path d="M600 214 L600 300" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5" />
+
+  <!-- 星芒 -->
+  <path d="M600 172 L606 204 L638 210 L606 216 L600 248 L594 216 L562 210 L594 204 Z" fill="#ffffff" opacity="0.9" />
+  <path d="M746 302 L749 314 L761 317 L749 320 L746 332 L743 320 L731 317 L743 314 Z" fill="#ffffff" opacity="0.65" />
+  <path d="M452 302 L455 312 L465 315 L455 318 L452 328 L449 318 L439 315 L449 312 Z" fill="#ffffff" opacity="0.5" />
+</svg>
